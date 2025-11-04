@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Primary Colors -->
+    <color name="light_pink">#FFB6C1</color>
+    <color name="peach">#FFDAB9</color>
+    <color name="lavender">#E6E6FA</color>
+    <color name="sky_blue">#87CEEB</color>
+    <color name="mint_green">#98FB98</color>
+    
+    <!-- Accent Colors -->
+    <color name="orange">#FFA500</color>
+    <color name="pink">#FF69B4</color>
+    <color name="purple">#9370DB</color>
+    
+    <!-- Category Colors -->
+    <color name="romantic_color">#FF6B9D</color>
+    <color name="flirty_color">#FFB6C1</color>
+    <color name="cheesy_color">#9370DB</color>
+    <color name="bold_color">#4A90E2</color>
+    <color name="sweetheart_color">#FFD1DC</color>
+    <color name="corny_color">#FFA500</color>
+    <color name="spicy_color">#FF6B6B</color>
+    <color name="tricky_color">#9B59B6</color>
+    <color name="techie_color">#5DADE2</color>
+    <color name="foodie_color">#52BE80</color>
+    
+    <!-- Background Colors -->
+    <color name="background_pastel">#FFF5F5</color>
+    <color name="background_gradient_start">#FFE5E5</color>
+    <color name="background_gradient_end">#FFF0E6</color>
+    
+    <!-- Card Colors -->
+    <color name="card_shadow">#20000000</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#F5F5F5</color>
+</resources>

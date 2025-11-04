@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Pickup Lines</string>
+    
+    <!-- Navigation -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    
+    <!-- Categories -->
+    <string name="romantic">Romantic</string>
+    <string name="flirty">Flirty</string>
+    <string name="cheesy">Cheesy</string>
+    <string name="bold">Bold</string>
+    <string name="sweetheart">Sweetheart</string>
+    <string name="corny">Corny</string>
+    <string name="spicy">Spicy</string>
+    <string name="tricky">Tricky</string>
+    <string name="techie">Techie</string>
+    <string name="foodie">Foodie</string>
+    
+    <!-- Menu Items -->
+    <string name="favorites">Favorites</string>
+    <string name="about">About</string>
+    <string name="contact">Contact</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="rate_us">Rate Us</string>
+    
+    <!-- Actions -->
+    <string name="like">Like</string>
+    <string name="copy">Copy</string>
+    <string name="share">Share</string>
+    <string name="copied">Copied to clipboard!</string>
+    <string name="no_favorites">No favorites yet</string>
+    
+    <!-- About -->
+    <string name="about_title">About</string>
+    <string name="about_content">Pickup Lines App is a fun, romantic app that provides categorized pickup lines for users to browse, like, copy, and share. Enjoy a light-hearted experience filled with humor, love, and flirting!</string>
+    
+    <!-- Contact -->
+    <string name="contact_title">Contact</string>
+    <string name="contact_content">Have questions or feedback? We\'d love to hear from you!\n\nEmail: support@pickuplinesapp.com</string>
+    
+    <!-- Privacy Policy -->
+    <string name="privacy_policy_title">Privacy Policy</string>
+    <string name="privacy_policy_content">Your privacy is important to us. This app does not collect any personal information. All favorites are stored locally on your device and are never transmitted to any server.</string>
+</resources>

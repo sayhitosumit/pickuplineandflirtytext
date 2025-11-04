@@ -1,0 +1,21 @@
+{
+  "category": "Foodie",
+  "lines": [
+    { "id": 1, "text": "Are you a pizza? Because you're the whole package." },
+    { "id": 2, "text": "You're like a fine wine - I want to savor every moment with you." },
+    { "id": 3, "text": "I don't need coffee in the morning. I just need to see your smile." },
+    { "id": 4, "text": "Are you a chocolate chip cookie? Because you're sweet and I want to eat you up." },
+    { "id": 5, "text": "You're like a perfect recipe - all the right ingredients in one place." },
+    { "id": 6, "text": "I don't need dessert. I just need you." },
+    { "id": 7, "text": "Are you a donut? Because you're hole-some." },
+    { "id": 8, "text": "You're like a good steak - rare, beautiful, and exactly what I need." },
+    { "id": 9, "text": "I don't need a menu. I just need to order you." },
+    { "id": 10, "text": "Are you a cupcake? Because you're sweet and I want to take a bite." },
+    { "id": 11, "text": "You're like a perfect latte - warm, smooth, and exactly what I need." },
+    { "id": 12, "text": "I don't need breakfast. I just need to wake up next to you." },
+    { "id": 13, "text": "Are you a sushi roll? Because you're making me roll with excitement." },
+    { "id": 14, "text": "You're like a good burger - all my favorite things in one place." },
+    { "id": 15, "text": "I don't need a recipe. I just need you to make my heart happy." }
+  ]
+}
+

@@ -1,0 +1,21 @@
+{
+  "category": "Techie",
+  "lines": [
+    { "id": 1, "text": "Are you Wi-Fi? Because I'm really feeling a connection." },
+    { "id": 2, "text": "Is your name Google? Because you have everything I've been searching for." },
+    { "id": 3, "text": "You must be a software update, because you've improved my system." },
+    { "id": 4, "text": "Are you a keyboard? Because you're my type." },
+    { "id": 5, "text": "You're like a good algorithm - complex, efficient, and exactly what I need." },
+    { "id": 6, "text": "I don't need a GPS. I just need to follow you." },
+    { "id": 7, "text": "Are you a computer? Because I can't imagine my life without you." },
+    { "id": 8, "text": "You're like a perfect code - no bugs, just beautiful." },
+    { "id": 9, "text": "I don't need a firewall. I just need you to protect my heart." },
+    { "id": 10, "text": "Are you a cloud? Because I want to sync with you." },
+    { "id": 11, "text": "You're like a good database - I want to query you all day." },
+    { "id": 12, "text": "I don't need a server. I just need you to host my heart." },
+    { "id": 13, "text": "Are you a bug? Because you've crashed my system." },
+    { "id": 14, "text": "You're like a perfect API - I want to integrate with you." },
+    { "id": 15, "text": "I don't need a framework. I just need you to build my life." }
+  ]
+}
+
