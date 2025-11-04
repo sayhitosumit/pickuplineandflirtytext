@@ -1,5 +1,6 @@
 package com.example.pickuplinesandflirtytext.adapter;
 
+import android.graphics.drawable.GradientDrawable;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -7,13 +8,13 @@ import android.widget.ImageButton;
 import android.widget.TextView;
 
 import androidx.annotation.NonNull;
-import androidx.core.content.ContextCompat;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.pickuplinesandflirtytext.CategoryDetailActivity;
 import com.example.pickuplinesandflirtytext.R;
 import com.example.pickuplinesandflirtytext.model.PickupLine;
 import com.example.pickuplinesandflirtytext.util.FavoritesManager;
+import com.example.pickuplinesandflirtytext.util.GradientHelper;
 
 import java.util.List;
 
@@ -43,7 +44,7 @@ public class PickupLinePagerAdapter extends RecyclerView.Adapter<PickupLinePager
     @Override
     public void onBindViewHolder(@NonNull PickupLineViewHolder holder, int position) {
         PickupLine pickupLine = pickupLines.get(position);
-        holder.bind(pickupLine);
+        holder.bind(pickupLine, position);
     }
 
     @Override
@@ -58,6 +59,7 @@ public class PickupLinePagerAdapter extends RecyclerView.Adapter<PickupLinePager
         private ImageButton copyButton;
         private ImageButton shareButton;
         private View cardView;
+        private View gradientContainer;
 
         PickupLineViewHolder(@NonNull View itemView) {
             super(itemView);
@@ -67,6 +69,18 @@ public class PickupLinePagerAdapter extends RecyclerView.Adapter<PickupLinePager
             copyButton = itemView.findViewById(R.id.btn_copy);
             shareButton = itemView.findViewById(R.id.btn_share);
             cardView = itemView.findViewById(R.id.card_view);
+            
+            // Find the inner ConstraintLayout that actually shows the gradient
+            gradientContainer = cardView.findViewById(R.id.gradient_container);
+            if (gradientContainer == null) {
+                // Fallback: find the first child view (ConstraintLayout)
+                if (cardView instanceof android.view.ViewGroup) {
+                    android.view.ViewGroup cardGroup = (android.view.ViewGroup) cardView;
+                    if (cardGroup.getChildCount() > 0) {
+                        gradientContainer = cardGroup.getChildAt(0);
+                    }
+                }
+            }
 
             likeButton.setOnClickListener(v -> {
                 int position = getAdapterPosition();
@@ -91,10 +105,25 @@ public class PickupLinePagerAdapter extends RecyclerView.Adapter<PickupLinePager
             });
         }
 
-        void bind(PickupLine pickupLine) {
+        void bind(PickupLine pickupLine, int position) {
             categoryNameView.setText(categoryName);
             pickupLineText.setText(pickupLine.getText());
-            cardView.setBackground(ContextCompat.getDrawable(itemView.getContext(), R.drawable.card_background_gradient));
+            
+            // Create dynamic gradient based on position
+            GradientDrawable gradient = GradientHelper.createGradientForPosition(
+                itemView.getContext(),
+                colorResId,
+                position
+            );
+            
+            // Apply gradient to the inner container view (the one that's actually visible)
+            if (gradientContainer != null) {
+                gradientContainer.setBackground(gradient);
+            } else {
+                // Fallback to cardView if container not found
+                cardView.setBackground(gradient);
+            }
+            
             updateLikeButton(pickupLine);
         }
 
