@@ -4,6 +4,8 @@ import android.content.ClipData;
 import android.content.ClipboardManager;
 import android.content.Intent;
 import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
 import android.view.View;
 import android.widget.ImageButton;
 import android.widget.TextView;
@@ -12,6 +14,8 @@ import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.Toolbar;
 import androidx.core.content.ContextCompat;
+import androidx.core.view.WindowCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
 import androidx.viewpager2.widget.ViewPager2;
 
 import com.aixsumi.pickuplinesandflirtytext.adapter.PickupLinePagerAdapter;
@@ -35,6 +39,12 @@ public class CategoryDetailActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_category_detail);
+
+        // Configure status bar to be transparent and set light icons
+        WindowCompat.setDecorFitsSystemWindows(getWindow(), false);
+        WindowInsetsControllerCompat windowInsetsController = WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
+        windowInsetsController.setAppearanceLightStatusBars(false); // Light icons for dark toolbar
+        getWindow().setStatusBarColor(android.graphics.Color.TRANSPARENT);
 
         Toolbar toolbar = findViewById(R.id.toolbar);
         setSupportActionBar(toolbar);
@@ -82,13 +92,30 @@ public class CategoryDetailActivity extends AppCompatActivity {
     }
 
     public void onLikeClick(PickupLine pickupLine) {
+        Toast toast;
         if (favoritesManager.isFavorite(pickupLine, categoryName)) {
             favoritesManager.removeFavorite(pickupLine, categoryName);
-            Toast.makeText(this, "Removed from favorites", Toast.LENGTH_SHORT).show();
+            toast = Toast.makeText(this, "Removed from favorites", Toast.LENGTH_SHORT);
         } else {
             favoritesManager.addFavorite(pickupLine, categoryName);
-            Toast.makeText(this, "Added to favorites", Toast.LENGTH_SHORT).show();
+            toast = Toast.makeText(this, "Added to favorites", Toast.LENGTH_SHORT);
         }
+        
+        // Position toast higher up to avoid overlapping with buttons
+        toast.setGravity(android.view.Gravity.CENTER_HORIZONTAL | android.view.Gravity.TOP, 0, 200);
+        
+        toast.show();
+        
+        // Cancel toast after shorter duration (1500ms instead of default ~2000ms)
+        Handler handler = new Handler(Looper.getMainLooper());
+        handler.postDelayed(() -> {
+            try {
+                toast.cancel();
+            } catch (Exception e) {
+                // Ignore if toast is already dismissed
+            }
+        }, 1500);
+        
         // Notify adapter to update the current item
         adapter.notifyItemChanged(currentPosition);
     }
