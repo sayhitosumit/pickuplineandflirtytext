@@ -1,4 +1,4 @@
-package com.example.pickuplinesandflirtytext;
+package com.aixsumi.pickuplinesandflirtytext;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -14,8 +14,8 @@ import androidx.drawerlayout.widget.DrawerLayout;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.example.pickuplinesandflirtytext.adapter.CategoryAdapter;
-import com.example.pickuplinesandflirtytext.model.Category;
+import com.aixsumi.pickuplinesandflirtytext.adapter.CategoryAdapter;
+import com.aixsumi.pickuplinesandflirtytext.model.Category;
 import com.google.android.material.navigation.NavigationView;
 
 import java.util.ArrayList;

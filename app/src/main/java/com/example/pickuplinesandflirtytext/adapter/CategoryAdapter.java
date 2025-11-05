@@ -1,4 +1,4 @@
-package com.example.pickuplinesandflirtytext.adapter;
+package com.aixsumi.pickuplinesandflirtytext.adapter;
 
 import android.view.LayoutInflater;
 import android.view.View;
@@ -9,8 +9,8 @@ import androidx.annotation.NonNull;
 import androidx.core.content.ContextCompat;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.example.pickuplinesandflirtytext.R;
-import com.example.pickuplinesandflirtytext.model.Category;
+import com.aixsumi.pickuplinesandflirtytext.R;
+import com.aixsumi.pickuplinesandflirtytext.model.Category;
 
 import java.util.List;
 

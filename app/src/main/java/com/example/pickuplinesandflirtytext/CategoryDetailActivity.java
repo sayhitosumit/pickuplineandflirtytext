@@ -1,4 +1,4 @@
-package com.example.pickuplinesandflirtytext;
+package com.aixsumi.pickuplinesandflirtytext;
 
 import android.content.ClipData;
 import android.content.ClipboardManager;
@@ -14,11 +14,11 @@ import androidx.appcompat.widget.Toolbar;
 import androidx.core.content.ContextCompat;
 import androidx.viewpager2.widget.ViewPager2;
 
-import com.example.pickuplinesandflirtytext.adapter.PickupLinePagerAdapter;
-import com.example.pickuplinesandflirtytext.model.CategoryData;
-import com.example.pickuplinesandflirtytext.model.PickupLine;
-import com.example.pickuplinesandflirtytext.util.FavoritesManager;
-import com.example.pickuplinesandflirtytext.util.JsonLoader;
+import com.aixsumi.pickuplinesandflirtytext.adapter.PickupLinePagerAdapter;
+import com.aixsumi.pickuplinesandflirtytext.model.CategoryData;
+import com.aixsumi.pickuplinesandflirtytext.model.PickupLine;
+import com.aixsumi.pickuplinesandflirtytext.util.FavoritesManager;
+import com.aixsumi.pickuplinesandflirtytext.util.JsonLoader;
 import com.google.android.material.snackbar.Snackbar;
 
 public class CategoryDetailActivity extends AppCompatActivity {

@@ -1,4 +1,4 @@
-package com.example.pickuplinesandflirtytext.adapter;
+package com.aixsumi.pickuplinesandflirtytext.adapter;
 
 import android.graphics.drawable.GradientDrawable;
 import android.view.LayoutInflater;
@@ -10,11 +10,11 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.example.pickuplinesandflirtytext.CategoryDetailActivity;
-import com.example.pickuplinesandflirtytext.R;
-import com.example.pickuplinesandflirtytext.model.PickupLine;
-import com.example.pickuplinesandflirtytext.util.FavoritesManager;
-import com.example.pickuplinesandflirtytext.util.GradientHelper;
+import com.aixsumi.pickuplinesandflirtytext.CategoryDetailActivity;
+import com.aixsumi.pickuplinesandflirtytext.R;
+import com.aixsumi.pickuplinesandflirtytext.model.PickupLine;
+import com.aixsumi.pickuplinesandflirtytext.util.FavoritesManager;
+import com.aixsumi.pickuplinesandflirtytext.util.GradientHelper;
 
 import java.util.List;
 

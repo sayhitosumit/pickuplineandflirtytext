@@ -1,10 +1,10 @@
-package com.example.pickuplinesandflirtytext.util;
+package com.aixsumi.pickuplinesandflirtytext.util;
 
 import android.content.Context;
 import android.content.SharedPreferences;
 import android.util.Log;
 
-import com.example.pickuplinesandflirtytext.model.PickupLine;
+import com.aixsumi.pickuplinesandflirtytext.model.PickupLine;
 import com.google.gson.Gson;
 import com.google.gson.reflect.TypeToken;
 

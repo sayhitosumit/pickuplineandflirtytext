@@ -1,4 +1,4 @@
-package com.example.pickuplinesandflirtytext.adapter;
+package com.aixsumi.pickuplinesandflirtytext.adapter;
 
 import android.view.LayoutInflater;
 import android.view.View;
@@ -9,10 +9,10 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.example.pickuplinesandflirtytext.FavoritesActivity;
-import com.example.pickuplinesandflirtytext.R;
-import com.example.pickuplinesandflirtytext.model.PickupLine;
-import com.example.pickuplinesandflirtytext.util.FavoritesManager;
+import com.aixsumi.pickuplinesandflirtytext.FavoritesActivity;
+import com.aixsumi.pickuplinesandflirtytext.R;
+import com.aixsumi.pickuplinesandflirtytext.model.PickupLine;
+import com.aixsumi.pickuplinesandflirtytext.util.FavoritesManager;
 
 import java.util.ArrayList;
 import java.util.List;

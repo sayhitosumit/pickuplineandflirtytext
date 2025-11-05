@@ -1,4 +1,4 @@
-package com.example.pickuplinesandflirtytext.model;
+package com.aixsumi.pickuplinesandflirtytext.model;
 
 import java.util.List;
 

@@ -1,10 +1,10 @@
-package com.example.pickuplinesandflirtytext.util;
+package com.aixsumi.pickuplinesandflirtytext.util;
 
 import android.content.Context;
 import android.graphics.drawable.GradientDrawable;
 import androidx.core.content.ContextCompat;
 
-import com.example.pickuplinesandflirtytext.R;
+import com.aixsumi.pickuplinesandflirtytext.R;
 
 public class GradientHelper {
     

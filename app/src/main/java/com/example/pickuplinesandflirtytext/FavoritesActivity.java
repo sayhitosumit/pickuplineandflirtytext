@@ -1,4 +1,4 @@
-package com.example.pickuplinesandflirtytext;
+package com.aixsumi.pickuplinesandflirtytext;
 
 import android.content.ClipData;
 import android.content.ClipboardManager;
@@ -14,9 +14,9 @@ import androidx.appcompat.widget.Toolbar;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.example.pickuplinesandflirtytext.adapter.FavoritesAdapter;
-import com.example.pickuplinesandflirtytext.model.PickupLine;
-import com.example.pickuplinesandflirtytext.util.FavoritesManager;
+import com.aixsumi.pickuplinesandflirtytext.adapter.FavoritesAdapter;
+import com.aixsumi.pickuplinesandflirtytext.model.PickupLine;
+import com.aixsumi.pickuplinesandflirtytext.util.FavoritesManager;
 import com.google.android.material.snackbar.Snackbar;
 
 import java.util.List;

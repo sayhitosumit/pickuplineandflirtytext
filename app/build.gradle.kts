@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.pickuplinesandflirtytext"
+    namespace = "com.aixsumi.pickuplinesandflirtytext"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "com.example.pickuplinesandflirtytext"
+        applicationId = "com.aixsumi.pickuplinesandflirtytext"
         minSdk = 28
         targetSdk = 36
         versionCode = 1

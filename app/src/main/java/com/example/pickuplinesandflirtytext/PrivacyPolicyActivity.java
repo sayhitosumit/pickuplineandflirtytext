@@ -1,4 +1,4 @@
-package com.example.pickuplinesandflirtytext;
+package com.aixsumi.pickuplinesandflirtytext;
 
 import android.os.Bundle;
 import android.widget.TextView;

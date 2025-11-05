@@ -1,4 +1,4 @@
-package com.example.pickuplinesandflirtytext.model;
+package com.aixsumi.pickuplinesandflirtytext.model;
 
 public class PickupLine {
     private int id;
