@@ -19,6 +19,7 @@ import com.aixsumi.pickuplinesandflirtytext.model.CategoryData;
 import com.aixsumi.pickuplinesandflirtytext.model.PickupLine;
 import com.aixsumi.pickuplinesandflirtytext.util.FavoritesManager;
 import com.aixsumi.pickuplinesandflirtytext.util.JsonLoader;
+import com.aixsumi.pickuplinesandflirtytext.util.PositionManager;
 import com.google.android.material.snackbar.Snackbar;
 
 public class CategoryDetailActivity extends AppCompatActivity {
@@ -26,6 +27,7 @@ public class CategoryDetailActivity extends AppCompatActivity {
     private PickupLinePagerAdapter adapter;
     private CategoryData categoryData;
     private FavoritesManager favoritesManager;
+    private PositionManager positionManager;
     private String categoryName;
     private int currentPosition = 0;
 
@@ -50,6 +52,7 @@ public class CategoryDetailActivity extends AppCompatActivity {
         }
 
         favoritesManager = new FavoritesManager(this);
+        positionManager = new PositionManager(this);
         categoryData = JsonLoader.loadCategoryData(this, fileName);
 
         if (categoryData == null || categoryData.getLines() == null || categoryData.getLines().isEmpty()) {
@@ -62,11 +65,18 @@ public class CategoryDetailActivity extends AppCompatActivity {
         adapter = new PickupLinePagerAdapter(categoryData.getLines(), categoryName, colorResId, this);
         viewPager.setAdapter(adapter);
 
+        // Restore saved position for this category
+        int savedPosition = positionManager.getPosition(categoryName);
+        viewPager.setCurrentItem(savedPosition, false);
+        currentPosition = savedPosition;
+
         viewPager.registerOnPageChangeCallback(new ViewPager2.OnPageChangeCallback() {
             @Override
             public void onPageSelected(int position) {
                 super.onPageSelected(position);
                 currentPosition = position;
+                // Save position immediately when page changes
+                positionManager.savePosition(categoryName, position);
             }
         });
     }
@@ -95,6 +105,15 @@ public class CategoryDetailActivity extends AppCompatActivity {
         shareIntent.setType("text/plain");
         shareIntent.putExtra(Intent.EXTRA_TEXT, pickupLine.getText());
         startActivity(Intent.createChooser(shareIntent, getString(R.string.share)));
+    }
+
+    @Override
+    protected void onPause() {
+        super.onPause();
+        // Backup: save position when activity is paused
+        if (categoryName != null && positionManager != null) {
+            positionManager.savePosition(categoryName, currentPosition);
+        }
     }
 
     @Override
