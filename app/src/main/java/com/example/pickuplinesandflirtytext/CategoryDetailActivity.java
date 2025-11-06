@@ -101,12 +101,21 @@ public class CategoryDetailActivity extends AppCompatActivity {
             toast = Toast.makeText(this, "Added to favorites", Toast.LENGTH_SHORT);
         }
         
-        // Position toast higher up to avoid overlapping with buttons
-        toast.setGravity(android.view.Gravity.CENTER_HORIZONTAL | android.view.Gravity.TOP, 0, 200);
+        // Position toast 1 cm from the top of the screen
+        // 1 cm = 0.394 inches, and at mdpi (160dpi), 1 inch = 160dp
+        // So 1 cm = 0.394 * 160 ≈ 63dp, convert to pixels based on screen density
+        android.util.DisplayMetrics displayMetrics = getResources().getDisplayMetrics();
+        float density = displayMetrics.density;
+        // 1 cm in dp: 1 cm = (1/2.54) inches = 0.394 inches
+        // At mdpi (160dpi): 0.394 * 160 = 63.04 dp
+        // Convert to pixels: 63.04 * density
+        float oneCmInPixels = 63.04f * density;
+        
+        toast.setGravity(android.view.Gravity.CENTER_HORIZONTAL | android.view.Gravity.TOP, 0, (int)oneCmInPixels);
         
         toast.show();
         
-        // Cancel toast after shorter duration (1500ms instead of default ~2000ms)
+        // Cancel toast after shorter duration (1000ms = 1 second)
         Handler handler = new Handler(Looper.getMainLooper());
         handler.postDelayed(() -> {
             try {
@@ -114,7 +123,7 @@ public class CategoryDetailActivity extends AppCompatActivity {
             } catch (Exception e) {
                 // Ignore if toast is already dismissed
             }
-        }, 1500);
+        }, 1000);
         
         // Notify adapter to update the current item
         adapter.notifyItemChanged(currentPosition);

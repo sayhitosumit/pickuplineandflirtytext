@@ -1,0 +1,28 @@
+Release Notes - Pickup Lines and Flirty Text
+
+Version 1.0
+
+New Features:
+• Double-tap to like - Instantly save your favorite pickup lines with a simple double-tap gesture
+• Beautiful animated heart icon appears when you like a line
+• Thousands of curated pickup lines across 10 categories: Romantic, Flirty, Cheesy, Bold, Sweetheart, Corny, Spicy, Tricky, Techie, and Foodie
+• Favorites collection - Save and organize your favorite lines for quick access
+• Easy sharing - Share pickup lines via text, email, or social media with one tap
+• Quick copy - Instantly copy any line to your clipboard
+• Beautiful card-based interface with dynamic gradient backgrounds
+• Progress tracking - Pick up where you left off in each category
+
+Improvements:
+• Smooth animations and transitions
+• Optimized performance for fast browsing
+• Clean, modern design
+• Intuitive user interface
+
+Privacy:
+• All data stored locally on your device
+• No personal information collected
+• No advertisements
+• Works completely offline
+
+Enjoy thousands of pickup lines and start better conversations today!
+
